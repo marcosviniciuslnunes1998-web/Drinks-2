@@ -138,7 +138,7 @@ return (
   <div className="modalfavoritos">
     <button className='Fecharfavoritos' onClick={() => setmodalfavoritos(false)}>X</button>
 
-    <h2>Favoritos</h2>
+    <h2 className="modfav">Favoritos</h2>
 
     {drink.filter(item => favoritos.includes(item.id)).length === 0 ? (
       <p>Você ainda não adicionou nenhum Drink.</p>
@@ -147,10 +147,10 @@ return (
         .filter(item => favoritos.includes(item.id))
         .map(item => (
           <div key={item.id}>
-            <img src={item.img} alt={item.nome} width={60} />
+            <img src={item.img} alt={item.nome} width={100} />
             <h4>{item.nome}</h4>
             <p>{item.ing}</p>
-            <button onClick={() => alternarFavorito(item.id)}>Remover</button>
+            <button className="remover" onClick={() => alternarFavorito(item.id)}>Remover</button>
               
           </div>
         ))

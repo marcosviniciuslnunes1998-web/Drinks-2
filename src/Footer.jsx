@@ -3,52 +3,67 @@ import './App.css'
 
 
 function Footer() {
-    let endereco = "https://api.groq.com/openai/v1/chat/completions"
+    let endereco = "http://localhost:3000/mensagem"
     const [Anandaconversa,setAnandaconversa]=useState(false);
     const [Conversa,setConversa]=useState ("");
     const [ChatIa,setChatIa]=useState([]);
       
-    async function Ananda() {
-        setChatIa(chatAnterior => [
+    
+      async function Ananda() {
+    if (!Conversa.trim()) return;
+
+    const mensagemEnviada = Conversa;
+
+    setChatIa(chatAnterior => [
         ...chatAnterior,
         {
             role: "user",
-            content: Conversa
+            content: mensagemEnviada
         }
     ]);
-        let resposta = await fetch (endereco,{
-            method:"POST",
-            headers :{"Content-type": "application/json",
-                "Authorization":"Bearer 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"
 
+    try {
+        let resposta = await fetch(endereco, {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
             },
-            body:JSON.stringify({
-                "model":"llama-3.3-70b-versatile",
-                "messages":[{
-                    "role":"system",
-                    "content":"Você é uma mixologista e bartender , responda em portugues-br, tire duvidas sobre drinks e como faze-los",
-
-                },
-                ...ChatIa,
-                {"role":"user",
-                    "content":Conversa }
-
-                ],
+            body: JSON.stringify({
+                mensagem: mensagemEnviada,
+                historico:ChatIa ,
             })
-        } )
-    
-     const dados = await resposta.json();
-     console.log(dados)
-     
-     setChatIa(chatAnterior => [
-        ...chatAnterior,
-        {
-            role: "assistant",
-            content: dados.choices[0].message.content,
+        });
+
+        const dados = await resposta.json();
+
+        if (!resposta.ok) {
+            throw new Error(dados.erro || "Erro ao consultar Ananda");
         }
-    ]);
- setConversa("");
+
+        console.log(dados);
+
+        setChatIa(chatAnterior => [
+            ...chatAnterior,
+            {
+                role: "assistant",
+                content: dados.resposta
+            }
+        ]);
+
+        setConversa("");
+
+    } catch (erro) {
+        console.error("Erro:", erro);
+
+        setChatIa(chatAnterior => [
+            ...chatAnterior,
+            {
+                role: "assistant",
+                content: "Não consegui responder agora. Tente novamente."
+            }
+        ]);
     }
+}
     
     return (
     <footer id='Ananda' className='Footer'>
