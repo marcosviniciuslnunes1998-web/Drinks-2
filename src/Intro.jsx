@@ -11,7 +11,7 @@ import { useEffect} from 'react'
 
 
  
-function Intro () {
+function Intro ({modalfavoritos,setmodalfavoritos}) {
     
     
  
@@ -38,7 +38,7 @@ function Intro () {
          {id:16 ,nome:"Bloodmary",img:"intro16.png",descpeq:"Drink salgado, a base de vodka , suco de tomate...",ing:"Sal , molho inglês , suco de limão,suco de tomate ,vodka ,pimenta e aipo para decorar",desc:"Em uma coquetelira acrescente todos os ingredientes coloque gelo e bata vigorosamente afim de airar o drink , em um copo alto acrescente o gelo e coe o drink ,decore com aipo",categoria:"Classico"},
 
 ];
-const [modalfavoritos,setmodalfavoritos]=useState(false)
+
 const [favoritos,setfavoritos] =useState(() => { try {
     return JSON.parse(localStorage.getItem("favoritos")) || [] } catch { return [] } 
 }) 

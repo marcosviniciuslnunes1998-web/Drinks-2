@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import './App.css'
 
-function Home() {
+
+function Home({setmodalfavoritos}) {
 
 
   return (
@@ -14,7 +15,7 @@ function Home() {
         <button className='inicio'  onClick={() => document.getElementById("historia").scrollIntoView({behavior:"smooth"})}>Historia</button>
         <button className='inicio' onClick={() => document.getElementById("catalogo").scrollIntoView({behavior:"smooth"})}>Catalogo</button>
         <button className='inicio' onClick ={() => document.getElementById("Ananda").scrollIntoView({behavior:"smooth"})}>Fale Com a Ananda</button>
-
+        <button className='inicio' onClick = {() => setmodalfavoritos(true)}> Favoritos </button>
       </div>
     </header>
     

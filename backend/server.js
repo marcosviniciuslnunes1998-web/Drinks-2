@@ -25,7 +25,7 @@ app.post('/mensagem', async (req, res) => {
     messages : [
         {
             role:'system',
-            content:`Você é uma mixologista e bartender. Responda em português brasileiro e tire dúvidas sobre drinks e como prepará-los.`
+            content:`Você é uma mixologista e bartender. Responda em português brasileiro e tire dúvidas sobre drinks e como prepará-los,Seja breve.`
 
         },
         ...historico,
@@ -48,8 +48,8 @@ res.json({
 
     }
 });
+const PORT = process.env.PORT || 3000;
 
-
-app.listen (3000,() => {console.log('Servidor rodando na porta 3000');
+app.listen (PORT, '0.0.0.0',() => {console.log(`Servidor rodando na porta ${PORT}`);
 
 });
