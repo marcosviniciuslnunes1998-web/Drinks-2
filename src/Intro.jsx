@@ -70,10 +70,10 @@ return (
     <div> <h2 className='h2-2'>Catalogo de Drinks</h2></div>
      <div className='card1'>
     
-        <button className='botao2' onClick={() => setcategoria ("todos")}>Todos</button>
-        <button className='botao2' onClick={() => setcategoria ("Classico")}>Clássicos</button>
-        <button className='botao2' onClick={()=> setcategoria ("Tropicais")}>Tropicais</button>
-        <button className='botao2' onClick={() => setcategoria ("Semalcool")}>Sem Álcool</button>
+        <button className={`btn btn-filter ${categoria === "todos" ? "active" : ""}`} onClick={() => setcategoria ("todos")}>Todos</button>
+          <button className={`btn btn-filter ${categoria === "Classico" ? "active" : ""}`}  onClick={() => setcategoria ("Classico")}>Clássicos</button>
+        <button className={`btn btn-filter ${categoria === "Tropicais" ? "active" : ""}`}  onClick={()=> setcategoria ("Tropicais")}>Tropicais</button>
+        <button className={`btn btn-filter ${categoria === "Semalcool" ? "active" : ""}`}  onClick={() => setcategoria ("Semalcool")}>Sem Álcool</button>
         
      </div>
     </div>
