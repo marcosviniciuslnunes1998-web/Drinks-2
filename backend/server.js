@@ -35,7 +35,10 @@ app.post('/mensagem', async (req, res) => {
     ]
  })
     });
-    if (!resposta.ok) {throw new Error('A Groq retornou um erro');
+    if (!resposta.ok) {
+    console.error('Erro da Groq:', resposta.status, dados);
+     throw new Error('A Groq retornou um erro');
+      
 }
     const dados = await resposta.json();
 res.json({
