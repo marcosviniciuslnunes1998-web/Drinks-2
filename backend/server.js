@@ -42,6 +42,7 @@ res.json({
     resposta:dados.choices[0].message.content
 });
     } catch(erro) {
+        console.error('Erro na Ananda:', erro);
         res.status(500).json({
             erro:'Erro ao consultar Ananda'
         });

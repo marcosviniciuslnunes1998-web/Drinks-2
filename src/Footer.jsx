@@ -3,7 +3,7 @@ import './App.css'
 
 
 function Footer() {
-    let endereco = "http://localhost:3000/mensagem"
+    let endereco = "https://drinks-2.onrender.com/mensagem"
     const [Anandaconversa,setAnandaconversa]=useState(false);
     const [Conversa,setConversa]=useState ("");
     const [ChatIa,setChatIa]=useState([]);
