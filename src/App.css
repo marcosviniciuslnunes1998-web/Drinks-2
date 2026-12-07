@@ -238,6 +238,17 @@ color:goldenrod;
   margin:50px 50px;
 
 }
+@media (max-width:768px) {
+  .introcard {
+    grid-template-columns: repeat (2 , 1fr);
+    margin :30px 15px;
+    gap:15px;
+  }
+  .introcard1 {
+    width:100%;
+    margin-left:0;
+  }
+}
 .introcard1{
   margin-left:30px;
   width:180px;
@@ -530,3 +541,17 @@ textarea{
 .btn-filter:hover {
   background: goldenrod;
   color: white; }
+  @media (max-width: 768px) {
+  .fundo {
+    background-position: center;
+    background-size: contain;
+    background-color: black;
+    background-repeat: no-repeat;
+  }
+
+  .fundofooter {
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+}
