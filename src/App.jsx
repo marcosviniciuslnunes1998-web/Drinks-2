@@ -21,10 +21,10 @@ function Home({setmodalfavoritos}) {
     
     <div className="main-hero">
     <div className='texthero'>
-        <h2 className="aprenda">Aprenda a Fazer <br/>
-        <span className='spanapp'>Drinks</span> Classicos
+        <h2 className="aprenda">Aprenda à Fazer <br/>
+        <span className='spanapp'>Drinks</span> Clássicos
         </h2>
-        <p className='paragrafo1'>Conheça nossa história,descubra sabores incriveis e converse com a Ananda sobre o universo da Mixologia.</p>
+        <p className='paragrafo1'>Conheça nossa história,descubra sabores incríveis e converse com a Ananda sobre o universo da Mixologia.</p>
 
     <button className="botao1" onClick={() => document.getElementById("catalogo").scrollIntoView({behavior:"smooth"})}>Explorar Catalogo 🍸</button>
          <button className="botao1" onClick={() => document.getElementById("Ananda").scrollIntoView({behavior:"smooth"})}>💭Converse com a Ananda </button></div>
