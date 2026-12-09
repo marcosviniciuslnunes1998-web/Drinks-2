@@ -12,8 +12,8 @@ function Home({setmodalfavoritos}) {
 
       <div className='botaoinicio'>
         <button className='inicio' onClick={() => document.getElementById("Inicio").scrollIntoView({behavior:"smooth"})} >Inicio</button>
-        <button className='inicio'  onClick={() => document.getElementById("historia").scrollIntoView({behavior:"smooth"})}>Historia</button>
-        <button className='inicio' onClick={() => document.getElementById("catalogo").scrollIntoView({behavior:"smooth"})}>Catalogo</button>
+        <button className='inicio'  onClick={() => document.getElementById("historia").scrollIntoView({behavior:"smooth"})}>História</button>
+        <button className='inicio' onClick={() => document.getElementById("catalogo").scrollIntoView({behavior:"smooth"})}>Catálogo</button>
         <button className='inicio' onClick ={() => document.getElementById("Ananda").scrollIntoView({behavior:"smooth"})}>Fale Com a Ananda</button>
         <button className='inicio' onClick = {() => setmodalfavoritos(true)}> Favoritos </button>
       </div>
