@@ -14,7 +14,7 @@ body {
     background-position: center;
     background-repeat: no-repeat;
 
-    min-height:600px;
+    
    width:auto;
    
     
@@ -43,7 +43,7 @@ body {
 .inicio {
   border:none;
   color:white;
-  margin-left:50px;
+  margin-left:20px;
   background:transparent;
   font-size:12px;
   cursor:pointer;
@@ -74,7 +74,7 @@ display:flex;
   background:black;
   border-radius:6px;
   color:goldenrod;
-  transition:0,3;
+  transition:0.3;
   text-align: center;
   margin-left:30px;
   font-weight: 600;
@@ -161,12 +161,11 @@ h4{
   height:auto;
   background:transparent;
   border: 1px solid rgb(231, 224, 224);
-  position:absolute;
+  position:fixed;
   font-size:12px;
   z-index: 9999;
   top:50%;
-  right:0;
-  left:70%;
+  left:50%;
   display: grid;
   align-items: center;
   justify-content: center;
@@ -208,6 +207,7 @@ h4{
 .card1 {
   margin:0 auto 0 ;
   
+  
 }
 
 .p2 {
@@ -240,7 +240,7 @@ color:goldenrod;
 }
 @media (max-width:768px) {
   .introcard {
-    grid-template-columns: repeat (2 , 1fr);
+    grid-template-columns: 1fr;
     margin :30px 15px;
     gap:15px;
   }
@@ -280,20 +280,22 @@ transform:scale(1.05);
 .h4-4{
   color:white;
 }
+
 .modalintro {
-  width:240px;
-  min-height:350px;
- font-size:12px;
-  position:absolute;
-  background:transparent;
+  width: 240px;
+  min-height: 250px;
+  font-size: 12px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: transparent;
   backdrop-filter: blur(12px);
   border: 1px solid rgb(231, 224, 224);
-  transform:scale(1.2);
-  z-index: 9999;
+  z-index: 10000;
   border-radius: 10px;
   text-align: center;
-  padding:10px;
-  
+  padding: 10px;
 }
 .p-3 {
   font-size:12px;
@@ -527,6 +529,7 @@ textarea{
   border-radius: 6px;
   cursor: pointer;
   transition: all 0.25s ease;
+  margin:10px 5px;
 }
 .btn:hover {
   background: goldenrod;
@@ -553,5 +556,127 @@ textarea{
     background-position: center;
     background-size: contain;
     background-repeat: no-repeat;
+  }
+}
+@media (max-width:468px) {
+  .introcard {
+    grid-template-columns: repeat (2 , 1fr);
+    margin :30px 15px;
+    gap:15px;
+  }
+  .introcard1 {
+    width:100%;
+    margin-left:0;
+  }
+}
+@media (max-width: 768px) {
+  .herofundo {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    padding: 25px 15px;
+  }
+
+  .herotext {
+    width: 100%;
+    margin: 0;
+  }
+
+  .herotext1 {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    margin: 25px 0 0;
+    gap: 10px;
+  }
+
+  .card {
+    width: 100%;
+    height: auto;
+    min-height: 230px;
+  }
+
+  .lermais {
+    margin-top: 25px;
+  }
+}
+@media (max-width: 468px) {
+  .herofundo {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    padding: 25px 15px;
+  }
+
+  .herotext {
+    width: 100%;
+    margin: 0;
+  }
+
+  .herotext1 {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    margin: 25px 0 0;
+    gap: 15px;
+  }
+
+  .card {
+    width: 100%;
+    height: auto;
+    min-height: 230px;
+  }
+
+  .lermais {
+    margin-top: 25px;
+  }
+}
+@media (max-width: 768px) {
+  .modal {
+    width: 85%;
+    max-width: 270px;
+    font-size: 11px;
+    transform: translate(-50%, -50%);
+  }
+
+  .modalintro {
+    width: 85%;
+    max-width: 240px;
+    min-height: auto;
+    max-height: 80vh;
+    overflow-y: auto;
+    font-size: 11px;
+    transform: translate(-50%, -50%);
+  }
+}
+@media (max-width: 768px) {
+  .modalconversa {
+    width: 90%;
+    max-width: 400px;
+    height: 75vh;
+    max-height: 500px;
+    right: 5%;
+    top: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+
+  .resposta {
+    font-size: 12px;
+  }
+
+  h5 {
+    font-size: 13px;
+  }
+
+  .conversafooter {
+    flex-direction: column;
+    width: 100%;
+    gap: 8px;
+  }
+
+  .conversafooter textarea {
+    width: 100%;
+    max-width: 100%;
   }
 }
