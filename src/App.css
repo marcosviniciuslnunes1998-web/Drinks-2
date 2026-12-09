@@ -161,7 +161,7 @@ h4{
   height:auto;
   background:transparent;
   border: 1px solid rgb(231, 224, 224);
-  position:fixed;
+  position:absolute;
   font-size:12px;
   z-index: 9999;
   top:50%;
@@ -173,6 +173,7 @@ h4{
   transform: scale(1.1);
   border-radius:10px;
   padding:10px 10px;
+  
 }
 
   
